@@ -1,0 +1,7 @@
+# compiled output
+calculator
+*.o
+*.exe
+
+# macOS
+.DS_Store
